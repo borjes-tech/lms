@@ -10,7 +10,7 @@ them for review, and a moderator publishes them. Learners enrol, open lessons in
 them; the plugin works out progress and announces when a course is complete. A learner is a signed-in user who may also be
 linked to a party and a sponsor. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["party"]
 # Quizzes and assignments come from lms_assess, when it is installed.
 optional_dependencies = ["lms_assess"]

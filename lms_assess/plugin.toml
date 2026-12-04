@@ -11,7 +11,7 @@ order. Learners take the quiz in a timed page that saves as they go; the server 
 itself, scores the attempt and tells the lesson when it is passed. Open answers wait for an instructor. Assignments are handed
 in as text, a link or a file and passed or failed with a comment. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["lms"]
 capabilities = ["db::query", "db::mutate", "org::members", "plugins::call", "events::emit", "notify::send", "scheduler::enqueue"]
 access_models = [
