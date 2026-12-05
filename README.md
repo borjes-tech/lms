@@ -63,4 +63,4 @@ Roles live in `lms`: `lms_author`, `lms_instructor`, `lms_moderator`, `lms_evalu
 
 ## Status
 
-Version 0.1.0. Licensed under the Business Source License 1.1, see [`LICENSE`](./LICENSE). This workspace replaces the earlier library stub.
+Version 0.1.0. Licensed under the Apache License 2.0, see [`LICENSE`](./LICENSE). This workspace replaces the earlier library stub.
