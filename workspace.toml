@@ -1,7 +1,7 @@
 [workspace]
 name = "lms"
 label = "Learning"
-version = "0.1.0"
+version = "0.1.1"
 description = "Courses, lessons, progress, quizzes, cohorts, certificates and learning paths."
 long_description = """
 Learning management for Aether. Learners are signed-in users who may also be linked to a party (a customer or a

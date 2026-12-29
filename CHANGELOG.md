@@ -2,6 +2,10 @@
 
 Notable changes to the Aether Learning plugins, newest first. Dates are commit dates.
 
+## 2026-12-17
+
+- 2026-12-17: `lms` 0.1.1, `lms_assess` 0.1.4: declare the Aether versions they work with (`aether = ">=0.0.1, <=1.0.0"`).
+
 ## 2026-10-31
 - Updated plugin logos, models and pages; new features.
 

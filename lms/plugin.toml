@@ -2,7 +2,8 @@
 name = "lms"
 icon_path = "assets/logo.svg"
 label = "Learning"
-version = "0.1.0"
+version = "0.1.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Courses with chapters and lessons, enrollment, progress the server works out, lesson order, reviews, and roles for authors, instructors and moderators."
 long_description = """
 Courses for Aether. Authors write courses of chapters and lessons (Markdown, an uploaded video or a video link, a file), send

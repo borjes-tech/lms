@@ -2,7 +2,8 @@
 name = "lms_assess"
 icon_path = "assets/logo.svg"
 label = "Quizzes"
-version = "0.1.3"
+version = "0.1.4"
+aether = ">=0.0.1, <=1.0.0"
 description = "A bank of questions, quizzes with attempts, a timer and a pass mark, assignments handed in and graded, and a marking queue."
 long_description = """
 Assessments for the learning plugin. Authors keep a bank of questions for a course (one answer, several answers, a short
